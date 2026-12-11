@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ec">
+  <meta name="description" content="Casa Forma: una experiencia de catálogo digital para explorar mobiliario y piezas de diseño.">
+  <title>Casa Forma — Objetos para vivir</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="products.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <div class="announcement">DISEÑO QUE ACOMPAÑA TU ESPACIO <span>·</span> EXPERIENCIA DE PORTAFOLIO</div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Casa Forma, inicio">
+      <span class="brand-mark" aria-hidden="true">CF</span>
+      <span class="brand-wordmark">CASA <strong>FORMA</strong><small>OBJETOS PARA VIVIR</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-nav-toggle><span></span><span></span><span class="sr-only">Abrir menú</span></button>
+    <nav class="primary-nav" id="primary-nav" data-nav>
+      <a class="is-current" href="index.html">Inicio</a>
+      <a href="catalogo.html">Colección</a>
+      <a href="catalogo.html?3d=1">Piezas 3D</a>
+      <a href="#proyecto">El concepto</a>
+    </nav>
+    <div class="header-actions">
+      <a class="icon-action" href="catalogo.html?favorites=1" aria-label="Ver favoritos">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.7c0 5-8.8 11-8.8 11s-8.8-6-8.8-11a4.7 4.7 0 0 1 8.8-2.4 4.7 4.7 0 0 1 8.8 2.4Z"/></svg>
+        <span class="count-badge" data-fav-count>0</span>
+      </a>
+      <button class="cart-action" type="button" data-open-cart aria-label="Abrir carrito">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.1 11.1a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 1.9-1.4L22 8H6"/><circle cx="10" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/></svg>
+        <span>Carrito</span><span class="count-badge" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Mobiliario con intención</p>
+        <h1>Un espacio que se siente <em>tuyo.</em></h1>
+        <p class="hero-lede">Piezas de líneas sencillas, tonos cálidos y detalles pensados para acompañar la vida diaria.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="catalogo.html">Explorar la colección <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#proyecto">Conoce el concepto <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-note"><span class="note-star" aria-hidden="true">✳</span><span>Diseño sereno · Funcionalidad diaria</span></div>
+      </div>
+      <div class="hero-visual">
+        <img src="buro-flotante-negro-ambiente.png" alt="Buró flotante negro integrado en un dormitorio cálido" fetchpriority="high">
+        <div class="hero-caption"><span>COLECCIÓN DE TEMPORADA</span><strong>Pequeños detalles,<br>grandes momentos.</strong><a href="producto.html?slug=buro-flotante">Ver la pieza ↗</a></div>
+        <span class="hero-index" aria-hidden="true">01 <i>/</i> 06</span>
+      </div>
+    </section>
+
+    <section class="intro-strip section-shell" aria-label="Características de la colección">
+      <div><span class="strip-number">01</span><strong>Diseño útil</strong><small>Para espacios reales</small></div>
+      <div><span class="strip-number">02</span><strong>Acabados cálidos</strong><small>Texturas que invitan</small></div>
+      <div><span class="strip-number">03</span><strong>Explora en 3D</strong><small>Gira algunas piezas</small></div>
+    </section>
+
+    <section class="featured-section section-shell" id="coleccion">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span></span> Selección Casa Forma</p><h2>Piezas que hacen espacio.</h2><p>Una colección de muestra para descubrir distintas formas de habitar.</p></div>
+        <a class="text-link" href="catalogo.html">Ver colección completa <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="product-grid featured-grid" id="featured-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="story-section section-shell" id="proyecto">
+      <div class="story-image"><img src="lampara-hexa-negro-ambiente.png" alt="Lámpara hexagonal de luz cálida sobre una repisa" loading="lazy"><span class="image-index">CF · 2026</span></div>
+      <div class="story-copy"><p class="eyebrow"><span></span> El concepto</p><h2>Menos ruido.<br><em>Más hogar.</em></h2><p>Esta experiencia reúne un catálogo visual, fichas de producto y modelos tridimensionales en un recorrido sencillo, pensado primero para las personas.</p><p>Explora la colección, guarda tus piezas favoritas y prueba el visor 3D en los modelos disponibles.</p><a class="button button-outline" href="catalogo.html?3d=1">Descubrir modelos 3D <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section class="closing-cta section-shell">
+      <div><p class="eyebrow"><span></span> Encuentra tu próximo detalle</p><h2>Un buen espacio empieza con una buena idea.</h2></div>
+      <a class="button button-light" href="catalogo.html">Ver todas las piezas <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-main"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true">CF</span><span class="brand-wordmark">CASA <strong>FORMA</strong><small>OBJETOS PARA VIVIR</small></span></a><p>Una demostración de comercio electrónico estático, creada para mostrar diseño, catálogo y visualización 3D.</p><a class="footer-link" href="catalogo.html">Explorar colección ↗</a></div><div class="footer-bottom"><span>© 2026 Casa Forma · Proyecto de portafolio</span><span>Los productos, precios y especificaciones son datos de demostración.</span></div></footer>
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+</body>
+</html>
