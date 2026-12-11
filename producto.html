@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ec">
+  <meta name="description" content="Ficha de producto de Casa Forma con galería de imágenes y visor tridimensional.">
+  <title>Ficha de producto — Casa Forma</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.3.1/model-viewer.min.js"></script>
+  <script src="products.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <div class="announcement">DISEÑO QUE ACOMPAÑA TU ESPACIO <span>·</span> EXPERIENCIA DE PORTAFOLIO</div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Casa Forma, inicio"><span class="brand-mark" aria-hidden="true">CF</span><span class="brand-wordmark">CASA <strong>FORMA</strong><small>OBJETOS PARA VIVIR</small></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-nav-toggle><span></span><span></span><span class="sr-only">Abrir menú</span></button>
+    <nav class="primary-nav" id="primary-nav" data-nav><a href="index.html">Inicio</a><a class="is-current" href="catalogo.html">Colección</a><a href="catalogo.html?3d=1">Piezas 3D</a><a href="index.html#proyecto">El concepto</a></nav>
+    <div class="header-actions"><a class="icon-action" href="catalogo.html?favorites=1" aria-label="Ver favoritos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.7c0 5-8.8 11-8.8 11s-8.8-6-8.8-11a4.7 4.7 0 0 1 8.8-2.4 4.7 4.7 0 0 1 8.8 2.4Z"/></svg><span class="count-badge" data-fav-count>0</span></a><button class="cart-action" type="button" data-open-cart aria-label="Abrir carrito"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.1 11.1a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 1.9-1.4L22 8H6"/><circle cx="10" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/></svg><span>Carrito</span><span class="count-badge" data-cart-count>0</span></button></div>
+  </header>
+  <main id="main" class="section-shell product-detail-page"><div id="product-detail" class="product-loading">Preparando la ficha de la pieza…</div></main>
+  <footer class="site-footer"><div class="footer-main"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true">CF</span><span class="brand-wordmark">CASA <strong>FORMA</strong><small>OBJETOS PARA VIVIR</small></span></a><p>Ficha de demostración con imágenes locales y visor 3D para explorar el producto.</p><a class="footer-link" href="catalogo.html">Volver a la colección ↗</a></div><div class="footer-bottom"><span>© 2026 Casa Forma · Proyecto de portafolio</span><span>Los datos de muestra no representan una oferta comercial.</span></div></footer>
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+</body>
+</html>
